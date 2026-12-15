@@ -285,7 +285,7 @@ const Summary = () => {
           <div className="flex w-full justify-between p-3 rounded-2xl items-center mb-3 bg-white">
             <span className="text-sm font-bold">
               {isAr
-                ? "احصل على كاش باك عند استخدامك البطاقة الائتمانية ٣٠٪"
+                ? "احصل على كاش باك عند استخدامك البطاقة الائتمانية 40%"
                 : "Get 30% cashback when you use your credit card"}
             </span>
             <img src="/pay1.jpeg" className="w-12 rounded-lg" />
